@@ -77,7 +77,7 @@ Some of the main technical areas explored during development include:
 
 
 
-- **Gameplay Programming:\* Player mechanics, weapon behavior, ammunition management, and interactive objects.
+- **Gameplay Programming:* Player mechanics, weapon behavior, ammunition management, and interactive objects.
 
 - **3D Environment Design:** Creating custom models, assembling environments, and working with materials and textures.
 
