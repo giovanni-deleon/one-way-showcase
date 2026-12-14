@@ -106,7 +106,7 @@ Some of the main technical areas explored during development include:
 
 - Git \& GitHub
 
-- Image and audio editing tools
+- Krita and Audacity
 
 
 
