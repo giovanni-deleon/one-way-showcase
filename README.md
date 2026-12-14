@@ -2,11 +2,11 @@
 
 
 
-\*A first-person 3D game developed with Godot 4.3.\*
+*A first-person 3D game developed with Godot 4.3.*
 
 
 
-\*\*One Way\*\* is an independent game development project focused on first-person gameplay, environmental design, and immersive presentation. The project combines custom 3D modeling, gameplay programming, lighting, and audio production.
+**One Way** is an independent game development project focused on first-person gameplay, environmental design, and immersive presentation. The project combines custom 3D modeling, gameplay programming, lighting, and audio production.
 
 ## Screenshots
 
@@ -25,13 +25,13 @@
 ![One Way - Main Menu](screenshots/main-menu.png)
 ![One Way - Terminal](screenshots/up.png)
 
-> \*\*Status:\*\* In Development  
+> **Status:** In Development  
 
-> \*\*Engine:\*\* Godot 4.3  
+> **Engine:** Godot 4.3  
 
-> \*\*Language:\*\* GDScript  
+> **Language:** GDScript  
 
-> \*\*Renderer:\*\* Forward+
+> **Renderer:** Forward+
 
 
 
@@ -51,21 +51,21 @@ The project is an opportunity to develop skills across the full game development
 
 
 
-\- First-person player controller
+- First-person player controller
 
-\- Weapon system with ammunition mechanics
+- Weapon system with ammunition mechanics
 
-\- Functional elevator interaction
+- Functional elevator interaction
 
-\- Three separate gameplay phases
+- Three separate gameplay phases
 
-\- Main menu
+- Main menu
 
-\- Custom-modeled and textured environments
+- Custom-modeled and textured environments
 
-\- Custom recorded and edited sound effects
+- Custom recorded and edited sound effects
 
-\- Baked and dynamic lighting
+- Baked and dynamic lighting
 
 
 
@@ -77,15 +77,15 @@ Some of the main technical areas explored during development include:
 
 
 
-\- \*\*Gameplay Programming:\*\* Player mechanics, weapon behavior, ammunition management, and interactive objects.
+- **Gameplay Programming:\* Player mechanics, weapon behavior, ammunition management, and interactive objects.
 
-\- \*\*3D Environment Design:\*\* Creating custom models, assembling environments, and working with materials and textures.
+- **3D Environment Design:** Creating custom models, assembling environments, and working with materials and textures.
 
-\- \*\*Lighting and Rendering:\*\* Experimenting with baked lighting, dynamic lighting, shadows, ambient occlusion, and occlusion culling.
+- **Lighting and Rendering:** Experimenting with baked lighting, dynamic lighting, shadows, ambient occlusion, and occlusion culling.
 
-\- \*\*Audio Production:\*\* Recording and editing sound effects to support gameplay and environmental immersion.
+- **Audio Production:** Recording and editing sound effects to support gameplay and environmental immersion.
 
-\- \*\*Scene Management:\*\* Organizing separate gameplay phases and integrating different gameplay experiences.
+- **Scene Management:** Organizing separate gameplay phases and integrating different gameplay experiences.
 
 ## Technical Challenges
 
@@ -98,15 +98,15 @@ Some of the main technical areas explored during development include:
 
 
 
-\- Godot Engine 4.3
+- Godot Engine 4.3
 
-\- GDScript
+- GDScript
 
-\- Blender
+- Blender
 
-\- Git \& GitHub
+- Git \& GitHub
 
-\- Image and audio editing tools
+- Image and audio editing tools
 
 
 
@@ -126,9 +126,9 @@ One Way is actively being developed. Gameplay systems, environments, presentatio
 
 
 
-\---
+---
 
 
 
-\*This repository documents the development process and showcases the project. The game source code and original assets are maintained separately in a private repository.\*
+*This repository documents the development process and showcases the project. The game source code and original assets are maintained separately in a private repository.*
 
